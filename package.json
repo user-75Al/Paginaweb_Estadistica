@@ -1,0 +1,25 @@
+{
+  "name": "proyct_calcular_valores_probyest",
+  "version": "1.0.0",
+  "description": "Aplicación web para calcular estadísticas descriptivas y visualizar datos.",
+  "main": "src/presentation/index.js",
+  "scripts": {
+    "start": "lite-server",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "estadisticas",
+    "matematicas",
+    "javascript",
+    "vanilla",
+    "chart.js"
+  ],
+  "author": "Gemini CLI",
+  "license": "ISC",
+  "dependencies": {
+    "chart.js": "^4.4.1"
+  },
+  "devDependencies": {
+    "lite-server": "^2.6.1"
+  }
+}
